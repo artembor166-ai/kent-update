@@ -1,22 +1,27 @@
 {
- "version": 1796250328,
+ "version": 1796253271,
  "paks": [
   {
    "name": "map",
    "title": "Карта",
-   "md5": "d53dce5e81b2b8433cfc07d586277d9b",
-   "nonce": "cd4154c505d5609542d735c764b0635e",
-   "size": 73427715,
+   "md5": "88b9857501ac8432028a59bbd634b232",
+   "nonce": "d699a9cf948c60d13d2756c91f2f8063",
+   "size": 118776777,
    "chunks": [
     {
      "f": "kmg/map.c000",
      "size": 47185920,
-     "md5": "469cafdbd05fa6f26450ca58ad052b1b"
+     "md5": "2a005fd4038ff2ed75b9e39bba2335e8"
     },
     {
      "f": "kmg/map.c001",
-     "size": 26241795,
-     "md5": "f28541c970185011236d5490668da6a6"
+     "size": 47185920,
+     "md5": "4c5faa8f6f42aa66e579ef82bf46fe31"
+    },
+    {
+     "f": "kmg/map.c002",
+     "size": 24404937,
+     "md5": "75e5887581c018eaefe2e4b9411fa9f2"
     }
    ]
   },
