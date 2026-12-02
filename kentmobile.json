@@ -1,0 +1,95 @@
+{
+ "version": 1796250328,
+ "paks": [
+  {
+   "name": "map",
+   "title": "Карта",
+   "md5": "d53dce5e81b2b8433cfc07d586277d9b",
+   "nonce": "cd4154c505d5609542d735c764b0635e",
+   "size": 73427715,
+   "chunks": [
+    {
+     "f": "kmg/map.c000",
+     "size": 47185920,
+     "md5": "469cafdbd05fa6f26450ca58ad052b1b"
+    },
+    {
+     "f": "kmg/map.c001",
+     "size": 26241795,
+     "md5": "f28541c970185011236d5490668da6a6"
+    }
+   ]
+  },
+  {
+   "name": "skins",
+   "title": "Скины",
+   "md5": "17a9809d3886da0519cd07d482251f49",
+   "nonce": "27057033d53440a2e245dca7ac8fc13f",
+   "size": 153182622,
+   "chunks": [
+    {
+     "f": "kmg/skins.c000",
+     "size": 47185920,
+     "md5": "96c6f12658990c5433f8d58333313ffb"
+    },
+    {
+     "f": "kmg/skins.c001",
+     "size": 47185920,
+     "md5": "57028d49f991f5b2a941d18ff5d53e69"
+    },
+    {
+     "f": "kmg/skins.c002",
+     "size": 47185920,
+     "md5": "7f0c7fe8ecbd5e3bce975db152266979"
+    },
+    {
+     "f": "kmg/skins.c003",
+     "size": 11624862,
+     "md5": "03a337ad33d2995788f3cd06f3a1b5a4"
+    }
+   ]
+  },
+  {
+   "name": "acc",
+   "title": "Аксессуары и текстуры",
+   "md5": "6893c8bc83393394689b8e80b7f4b20b",
+   "nonce": "d48e8fa01ae699f506b2168d33e8f0d2",
+   "size": 31265607,
+   "chunks": [
+    {
+     "f": "kmg/acc.c000",
+     "size": 31265607,
+     "md5": "6893c8bc83393394689b8e80b7f4b20b"
+    }
+   ]
+  },
+  {
+   "name": "anim",
+   "title": "Анимации",
+   "md5": "eadbf930b7c719d86081bc5541cf28ab",
+   "nonce": "651a2d99f7409e4b91e77a1d8721eadb",
+   "size": 11130577,
+   "chunks": [
+    {
+     "f": "kmg/anim.c000",
+     "size": 11130577,
+     "md5": "eadbf930b7c719d86081bc5541cf28ab"
+    }
+   ]
+  },
+  {
+   "name": "thumbs",
+   "title": "Картинки меню",
+   "md5": "7a4a0a8d0a6a790f183b999beb03370b",
+   "nonce": "c65c74acfb1f42c75edd11807a3244ae",
+   "size": 1097964,
+   "chunks": [
+    {
+     "f": "kmg/thumbs.c000",
+     "size": 1097964,
+     "md5": "7a4a0a8d0a6a790f183b999beb03370b"
+    }
+   ]
+  }
+ ]
+}
