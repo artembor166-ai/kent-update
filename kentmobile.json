@@ -1,56 +1,61 @@
 {
- "version": 1796253271,
+ "version": 1796256123,
  "paks": [
   {
    "name": "map",
    "title": "Карта",
-   "md5": "88b9857501ac8432028a59bbd634b232",
-   "nonce": "d699a9cf948c60d13d2756c91f2f8063",
-   "size": 118776777,
+   "md5": "7dc6b1a3550f06cd0b449b14a7a0e568",
+   "nonce": "4a27cf46b6e64c7247c655c69abac9e7",
+   "size": 119551940,
    "chunks": [
     {
      "f": "kmg/map.c000",
      "size": 47185920,
-     "md5": "2a005fd4038ff2ed75b9e39bba2335e8"
+     "md5": "c16bdd716fb265bb896853e94d3d656d"
     },
     {
      "f": "kmg/map.c001",
      "size": 47185920,
-     "md5": "4c5faa8f6f42aa66e579ef82bf46fe31"
+     "md5": "ae77e5036aa7faea5d731550fb3d1611"
     },
     {
      "f": "kmg/map.c002",
-     "size": 24404937,
-     "md5": "75e5887581c018eaefe2e4b9411fa9f2"
+     "size": 25180100,
+     "md5": "55fcf88a2ba22b1fa2a42c17324960f3"
     }
    ]
   },
   {
    "name": "skins",
    "title": "Скины",
-   "md5": "17a9809d3886da0519cd07d482251f49",
-   "nonce": "27057033d53440a2e245dca7ac8fc13f",
-   "size": 153182622,
+   "md5": "9a80cd979a7b293a0553a14036d0ae08",
+   "nonce": "4a35bfe47608c834c1426c3fc9b0610b",
+   "size": 209469946,
    "chunks": [
     {
      "f": "kmg/skins.c000",
      "size": 47185920,
-     "md5": "96c6f12658990c5433f8d58333313ffb"
+     "md5": "7232b1e1f609e49745d822d4f1c723cb"
     },
     {
      "f": "kmg/skins.c001",
      "size": 47185920,
-     "md5": "57028d49f991f5b2a941d18ff5d53e69"
+     "md5": "3598e0928c83251134f8ff78fe35b42d"
     },
     {
      "f": "kmg/skins.c002",
      "size": 47185920,
-     "md5": "7f0c7fe8ecbd5e3bce975db152266979"
+     "md5": "6cc4917f6abd69cfcb949bb6f67d48c5"
     },
     {
      "f": "kmg/skins.c003",
-     "size": 11624862,
-     "md5": "03a337ad33d2995788f3cd06f3a1b5a4"
+     "size": 47185920,
+     "md5": "00b70bf63a9571024192ef71faa649cb"
+    },
+    {
+     "f": "kmg/skins.c004",
+     "size": 20726266,
+     "md5": "ae64b7e61481b0739b701b1f0d961aec"
     }
    ]
   },
@@ -71,28 +76,28 @@
   {
    "name": "anim",
    "title": "Анимации",
-   "md5": "eadbf930b7c719d86081bc5541cf28ab",
-   "nonce": "651a2d99f7409e4b91e77a1d8721eadb",
-   "size": 11130577,
+   "md5": "33a2ac485026aeb335ea390859d119dd",
+   "nonce": "ec2f2e844b055af865354ecbbd8b9235",
+   "size": 10947318,
    "chunks": [
     {
      "f": "kmg/anim.c000",
-     "size": 11130577,
-     "md5": "eadbf930b7c719d86081bc5541cf28ab"
+     "size": 10947318,
+     "md5": "33a2ac485026aeb335ea390859d119dd"
     }
    ]
   },
   {
    "name": "thumbs",
    "title": "Картинки меню",
-   "md5": "7a4a0a8d0a6a790f183b999beb03370b",
-   "nonce": "c65c74acfb1f42c75edd11807a3244ae",
-   "size": 1097964,
+   "md5": "c7de0dae4d011abad0fc6292e1611755",
+   "nonce": "90264b6669623e69f61ab8bda78679f4",
+   "size": 1102074,
    "chunks": [
     {
      "f": "kmg/thumbs.c000",
-     "size": 1097964,
-     "md5": "7a4a0a8d0a6a790f183b999beb03370b"
+     "size": 1102074,
+     "md5": "c7de0dae4d011abad0fc6292e1611755"
     }
    ]
   }
