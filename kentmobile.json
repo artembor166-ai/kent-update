@@ -1,27 +1,27 @@
 {
- "version": 1796259075,
+ "version": 1796263576,
  "paks": [
   {
    "name": "map",
    "title": "Карта",
-   "md5": "7dc6b1a3550f06cd0b449b14a7a0e568",
-   "nonce": "4a27cf46b6e64c7247c655c69abac9e7",
-   "size": 119551940,
+   "md5": "d4140e5dce9dc5d446eef274dd78e203",
+   "nonce": "5e79b8af6dd52ea3842647b7e219cc39",
+   "size": 119530317,
    "chunks": [
     {
      "f": "kmg/map.c000",
      "size": 47185920,
-     "md5": "c16bdd716fb265bb896853e94d3d656d"
+     "md5": "8ea5727aca7a2f5627d3cb2df0c853fb"
     },
     {
      "f": "kmg/map.c001",
      "size": 47185920,
-     "md5": "ae77e5036aa7faea5d731550fb3d1611"
+     "md5": "c9b80950c122ea7ad172847fc7eda4c5"
     },
     {
      "f": "kmg/map.c002",
-     "size": 25180100,
-     "md5": "55fcf88a2ba22b1fa2a42c17324960f3"
+     "size": 25158477,
+     "md5": "de155cf393450b03d33090dbd7b68d25"
     }
    ]
   },
@@ -70,6 +70,30 @@
      "f": "kmg/acc.c000",
      "size": 31265607,
      "md5": "6893c8bc83393394689b8e80b7f4b20b"
+    }
+   ]
+  },
+  {
+   "name": "cars",
+   "title": "Машины",
+   "md5": "d32897322586c887fb50cd6f6a218b16",
+   "nonce": "423d4c9f7ea5f4259a4245f23530b341",
+   "size": 97645451,
+   "chunks": [
+    {
+     "f": "kmg/cars.c000",
+     "size": 47185920,
+     "md5": "e0874268e4c68f6022d65352c50d8e8e"
+    },
+    {
+     "f": "kmg/cars.c001",
+     "size": 47185920,
+     "md5": "5d9b00765deb63d0f1da36cfc8291060"
+    },
+    {
+     "f": "kmg/cars.c002",
+     "size": 3273611,
+     "md5": "8aa5c37fee241b2edeb6254fc54ea64c"
     }
    ]
   },
