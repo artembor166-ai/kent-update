@@ -1,27 +1,27 @@
 {
- "version": 1796263576,
+ "version": 1796270871,
  "paks": [
   {
    "name": "map",
    "title": "Карта",
-   "md5": "d4140e5dce9dc5d446eef274dd78e203",
-   "nonce": "5e79b8af6dd52ea3842647b7e219cc39",
-   "size": 119530317,
+   "md5": "2fa76ef9c4c87d3f0f782bcf64d1fea8",
+   "nonce": "f9aab1d6be57ea40b7972b4ca11e13fc",
+   "size": 119574584,
    "chunks": [
     {
      "f": "kmg/map.c000",
      "size": 47185920,
-     "md5": "8ea5727aca7a2f5627d3cb2df0c853fb"
+     "md5": "c145849091e0587af4032e56b71c45cb"
     },
     {
      "f": "kmg/map.c001",
      "size": 47185920,
-     "md5": "c9b80950c122ea7ad172847fc7eda4c5"
+     "md5": "c981016f1e481ad33f5e78d7fea1d165"
     },
     {
      "f": "kmg/map.c002",
-     "size": 25158477,
-     "md5": "de155cf393450b03d33090dbd7b68d25"
+     "size": 25202744,
+     "md5": "52888fcbacc91c1213bcef1422b073d7"
     }
    ]
   },
@@ -100,14 +100,14 @@
   {
    "name": "anim",
    "title": "Анимации",
-   "md5": "33a2ac485026aeb335ea390859d119dd",
-   "nonce": "ec2f2e844b055af865354ecbbd8b9235",
-   "size": 10947318,
+   "md5": "c91b29fa57b6ca8bac266a5c7f36a098",
+   "nonce": "50b26b0437d40d4382d32d3bbd7c639f",
+   "size": 11566549,
    "chunks": [
     {
      "f": "kmg/anim.c000",
-     "size": 10947318,
-     "md5": "33a2ac485026aeb335ea390859d119dd"
+     "size": 11566549,
+     "md5": "c91b29fa57b6ca8bac266a5c7f36a098"
     }
    ]
   },
