@@ -1,5 +1,5 @@
 {
- "version": 1796256123,
+ "version": 1796259075,
  "paks": [
   {
    "name": "map",
@@ -28,34 +28,34 @@
   {
    "name": "skins",
    "title": "Скины",
-   "md5": "9a80cd979a7b293a0553a14036d0ae08",
-   "nonce": "4a35bfe47608c834c1426c3fc9b0610b",
-   "size": 209469946,
+   "md5": "25c637b1ca9d883849aea81dbd8550e0",
+   "nonce": "4f367dc556a4ca62314ef156098c45c0",
+   "size": 210037645,
    "chunks": [
     {
      "f": "kmg/skins.c000",
      "size": 47185920,
-     "md5": "7232b1e1f609e49745d822d4f1c723cb"
+     "md5": "81cec19a869b7e016aedb3b837a2723a"
     },
     {
      "f": "kmg/skins.c001",
      "size": 47185920,
-     "md5": "3598e0928c83251134f8ff78fe35b42d"
+     "md5": "a577b93780cd1aaa1f0b9d47f351078b"
     },
     {
      "f": "kmg/skins.c002",
      "size": 47185920,
-     "md5": "6cc4917f6abd69cfcb949bb6f67d48c5"
+     "md5": "c3baf172081e2d00380138e78ed59c1f"
     },
     {
      "f": "kmg/skins.c003",
      "size": 47185920,
-     "md5": "00b70bf63a9571024192ef71faa649cb"
+     "md5": "750d2ae95d4c5c46d0e0d168eb9463b6"
     },
     {
      "f": "kmg/skins.c004",
-     "size": 20726266,
-     "md5": "ae64b7e61481b0739b701b1f0d961aec"
+     "size": 21293965,
+     "md5": "5eea9d284a2f5aefaed49a665f21b7c7"
     }
    ]
   },
@@ -90,14 +90,14 @@
   {
    "name": "thumbs",
    "title": "Картинки меню",
-   "md5": "c7de0dae4d011abad0fc6292e1611755",
-   "nonce": "90264b6669623e69f61ab8bda78679f4",
-   "size": 1102074,
+   "md5": "f2d30fdcfc3778890580e28b35d4d127",
+   "nonce": "8a0ea93593f7357836b708f9b82ce06e",
+   "size": 1101068,
    "chunks": [
     {
      "f": "kmg/thumbs.c000",
-     "size": 1102074,
-     "md5": "c7de0dae4d011abad0fc6292e1611755"
+     "size": 1101068,
+     "md5": "f2d30fdcfc3778890580e28b35d4d127"
     }
    ]
   }
