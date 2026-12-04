@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": 1796410759,
+ "version": 1796412551,
  "paks": [
   {
    "name": "map",
@@ -119,7 +119,7 @@
    "name": "skins",
    "title": "Скины",
    "buckets": 13,
-   "size": 210031680,
+   "size": 211805388,
    "parts": [
     {
      "id": "skins.00",
@@ -138,18 +138,18 @@
     },
     {
      "id": "skins.01",
-     "nonce": "8c0eeec703b68f129623086af397646a",
-     "size": 21807891,
+     "nonce": "5429ce4c83f614533845c246e984eb03",
+     "size": 22399127,
      "n": 213,
      "chunks": [
       {
-       "f": "kmg2/skins.01-8c0eeec7.c000",
-       "size": 21815944,
-       "md5": "a9a20aa7265822bb6de6ca6cafbb17d7",
+       "f": "kmg2/skins.01-5429ce4c.c000",
+       "size": 22407180,
+       "md5": "261ce6b3f0e39a9560bc4208e6668712",
        "at": 0
       }
      ],
-     "lst": "kmg2/skins.01-8c0eeec7.lst"
+     "lst": "kmg2/skins.01-5429ce4c.lst"
     },
     {
      "id": "skins.02",
@@ -168,18 +168,18 @@
     },
     {
      "id": "skins.03",
-     "nonce": "121b226628bde551fd4045a76377f51a",
-     "size": 28100667,
+     "nonce": "6c3f2af79c2a98e445b559abb2005ac2",
+     "size": 28691903,
      "n": 204,
      "chunks": [
       {
-       "f": "kmg2/skins.03-121b2266.c000",
-       "size": 28108312,
-       "md5": "40575ad617ac2ef235c09e09577b6949",
+       "f": "kmg2/skins.03-6c3f2af7.c000",
+       "size": 28699548,
+       "md5": "803eb2ed52d703967e606342bd8d31d1",
        "at": 0
       }
      ],
-     "lst": "kmg2/skins.03-121b2266.lst"
+     "lst": "kmg2/skins.03-6c3f2af7.lst"
     },
     {
      "id": "skins.04",
@@ -288,18 +288,18 @@
     },
     {
      "id": "skins.11",
-     "nonce": "44901ff4e40696adc5c893aa143a8279",
-     "size": 24833798,
+     "nonce": "0ec009b3e96870527e351448f7fa6e34",
+     "size": 25425034,
      "n": 210,
      "chunks": [
       {
-       "f": "kmg2/skins.11-44901ff4.c000",
-       "size": 24841917,
-       "md5": "a63387087799d2d219d35523337e890f",
+       "f": "kmg2/skins.11-0ec009b3.c000",
+       "size": 25433153,
+       "md5": "3160f9068534dc2b80651f2fe9ea9d85",
        "at": 0
       }
      ],
-     "lst": "kmg2/skins.11-44901ff4.lst"
+     "lst": "kmg2/skins.11-0ec009b3.lst"
     },
     {
      "id": "skins.12",
