@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": 1796391333,
+ "version": 1796410759,
  "paks": [
   {
    "name": "map",
@@ -458,22 +458,22 @@
    "name": "anim",
    "title": "Анимации",
    "buckets": 1,
-   "size": 11566523,
+   "size": 11721787,
    "parts": [
     {
      "id": "anim.00",
-     "nonce": "f99cc7cebeb495b5358e06e6a9df4512",
-     "size": 11566523,
+     "nonce": "d3eb8bc51b9476ae1964ae7dddb29b5c",
+     "size": 11721787,
      "n": 1,
      "chunks": [
       {
-       "f": "kmg2/anim.00-f99cc7ce.c000",
-       "size": 11566549,
-       "md5": "f4da072da9e1d447a80bb73ffc0aa2d0",
+       "f": "kmg2/anim.00-d3eb8bc5.c000",
+       "size": 11721813,
+       "md5": "29afa6c434e546cc0629bc051724275a",
        "at": 0
       }
      ],
-     "lst": "kmg2/anim.00-f99cc7ce.lst"
+     "lst": "kmg2/anim.00-d3eb8bc5.lst"
     }
    ]
   },
