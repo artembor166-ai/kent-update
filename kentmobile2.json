@@ -1,117 +1,117 @@
 {
  "format": 2,
- "version": 1796364000,
+ "version": 1796372030,
  "paks": [
   {
    "name": "map",
    "title": "Карта",
    "buckets": 7,
-   "size": 119433148,
+   "size": 23511089,
    "parts": [
     {
      "id": "map.00",
-     "nonce": "4c20e93d5061e517344fc294df515a40",
-     "size": 14665818,
-     "n": 868,
+     "nonce": "8f406b78f4f823cc0d8ac77737d4746a",
+     "size": 2294568,
+     "n": 641,
      "chunks": [
       {
-       "f": "kmg2/map.00-4c20e93d.c000",
-       "size": 14685474,
-       "md5": "73506b29e94087bf41318d3cb9f535f1",
+       "f": "kmg2/map.00-8f406b78.c000",
+       "size": 2309191,
+       "md5": "cdd333eaaa5d3d85e8982851e3d9ac9d",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.00-4c20e93d.lst"
+     "lst": "kmg2/map.00-8f406b78.lst"
     },
     {
      "id": "map.01",
-     "nonce": "45b9592d8dc7bdad192f7e7729316e73",
-     "size": 17624168,
-     "n": 874,
+     "nonce": "4dcc4fa2481c3a4888810093841616a8",
+     "size": 2223775,
+     "n": 623,
      "chunks": [
       {
-       "f": "kmg2/map.01-45b9592d.c000",
-       "size": 17643938,
-       "md5": "ca2ca26cdaf03f25ca1cf3faaaba8873",
+       "f": "kmg2/map.01-4dcc4fa2.c000",
+       "size": 2237989,
+       "md5": "d756d625b9df3807d56859d09adb75f0",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.01-45b9592d.lst"
+     "lst": "kmg2/map.01-4dcc4fa2.lst"
     },
     {
      "id": "map.02",
-     "nonce": "f30c7756007c74472ddb689beacd9aff",
-     "size": 14979894,
-     "n": 899,
+     "nonce": "04ebc90e12ef628f3191c67625536905",
+     "size": 2395686,
+     "n": 665,
      "chunks": [
       {
-       "f": "kmg2/map.02-f30c7756.c000",
-       "size": 15000254,
-       "md5": "fb9115ad4036c8083649e7eb5e78612f",
+       "f": "kmg2/map.02-04ebc90e.c000",
+       "size": 2410852,
+       "md5": "4647e6c596b7f6fc87defefcec80c5dd",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.02-f30c7756.lst"
+     "lst": "kmg2/map.02-04ebc90e.lst"
     },
     {
      "id": "map.03",
-     "nonce": "b179ef2f6b88164e30841d7e1e8b8a5b",
-     "size": 15843657,
-     "n": 892,
+     "nonce": "e988b62b9c61911abc94131f82f20c29",
+     "size": 2412164,
+     "n": 657,
      "chunks": [
       {
-       "f": "kmg2/map.03-b179ef2f.c000",
-       "size": 15863840,
-       "md5": "8352a55564d0da628a7d6c9022ab31d1",
+       "f": "kmg2/map.03-e988b62b.c000",
+       "size": 2427145,
+       "md5": "c3e11d26c72451b7324ccf89ff41b89b",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.03-b179ef2f.lst"
+     "lst": "kmg2/map.03-e988b62b.lst"
     },
     {
      "id": "map.04",
-     "nonce": "796e7081941df4e3a45f32a27f9d5152",
-     "size": 14667328,
-     "n": 905,
+     "nonce": "bf7187d34d3abac42f5d73a74a3bcb94",
+     "size": 5664879,
+     "n": 699,
      "chunks": [
       {
-       "f": "kmg2/map.04-796e7081.c000",
-       "size": 14687855,
-       "md5": "ed575a02f80d844914050eba009472bb",
+       "f": "kmg2/map.04-bf7187d3.c000",
+       "size": 5680834,
+       "md5": "ec9b203cf04716929d95194ade363837",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.04-796e7081.lst"
+     "lst": "kmg2/map.04-bf7187d3.lst"
     },
     {
      "id": "map.05",
-     "nonce": "badaf954c8f8487afbf71da12ab28985",
-     "size": 22817274,
-     "n": 916,
+     "nonce": "6f68bc88a83133d49a98fad6067c770b",
+     "size": 3747783,
+     "n": 659,
      "chunks": [
       {
-       "f": "kmg2/map.05-badaf954.c000",
-       "size": 22838005,
-       "md5": "590816f61b1cbb78ef49803d80dd9278",
+       "f": "kmg2/map.05-6f68bc88.c000",
+       "size": 3762813,
+       "md5": "82aaaf49c5a8b22507f79c3686b6f417",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.05-badaf954.lst"
+     "lst": "kmg2/map.05-6f68bc88.lst"
     },
     {
      "id": "map.06",
-     "nonce": "55ec5a9334a52e09daaa24c59e4caed1",
-     "size": 18835009,
-     "n": 894,
+     "nonce": "6436bc991f7d62d025a5c41c03a4693b",
+     "size": 4772234,
+     "n": 674,
      "chunks": [
       {
-       "f": "kmg2/map.06-55ec5a93.c000",
-       "size": 18855266,
-       "md5": "1afd91d53298b572a175127abb08a68a",
+       "f": "kmg2/map.06-6436bc99.c000",
+       "size": 4787612,
+       "md5": "fda3867857575b0b92388a548b34abb2",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.06-55ec5a93.lst"
+     "lst": "kmg2/map.06-6436bc99.lst"
     }
    ]
   },
