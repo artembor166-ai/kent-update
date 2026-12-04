@@ -1,117 +1,117 @@
 {
  "format": 2,
- "version": 1796372348,
+ "version": 1796373299,
  "paks": [
   {
    "name": "map",
    "title": "Карта",
    "buckets": 7,
-   "size": 121006470,
+   "size": 120940801,
    "parts": [
     {
      "id": "map.00",
-     "nonce": "9a69f29c249e69d3f1c6c1760ba2e042",
-     "size": 14960877,
+     "nonce": "25d7078b6db9c707f97c9c7cfa8b25fe",
+     "size": 14962135,
      "n": 870,
      "chunks": [
       {
-       "f": "kmg2/map.00-9a69f29c.c000",
-       "size": 14980577,
-       "md5": "89459b170ca4239b47093b89b715e121",
+       "f": "kmg2/map.00-25d7078b.c000",
+       "size": 14981835,
+       "md5": "bff4a6bad673b9f058a296bff4c21adf",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.00-9a69f29c.lst"
+     "lst": "kmg2/map.00-25d7078b.lst"
     },
     {
      "id": "map.01",
-     "nonce": "94353a86e7c07afcfeb109790930e4a4",
-     "size": 17608354,
+     "nonce": "a3527059d276886505753ad46e1602cf",
+     "size": 17598808,
      "n": 874,
      "chunks": [
       {
-       "f": "kmg2/map.01-94353a86.c000",
-       "size": 17628124,
-       "md5": "24fb03b6ec96b7fc50b341657fe75da2",
+       "f": "kmg2/map.01-a3527059.c000",
+       "size": 17618578,
+       "md5": "fb0b6b639903b2b24271b17dab1653d2",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.01-94353a86.lst"
+     "lst": "kmg2/map.01-a3527059.lst"
     },
     {
      "id": "map.02",
-     "nonce": "524edbb0f2ee4f80c41367ee4291ef42",
-     "size": 14979955,
+     "nonce": "2322ffbc3e53babbeeb5428d14182772",
+     "size": 14976189,
      "n": 900,
      "chunks": [
       {
-       "f": "kmg2/map.02-524edbb0.c000",
-       "size": 15000336,
-       "md5": "70030ac99c91ed424f00be1d47a95485",
+       "f": "kmg2/map.02-2322ffbc.c000",
+       "size": 14996570,
+       "md5": "77902f04c35978438e7f25b069ff0c7b",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.02-524edbb0.lst"
+     "lst": "kmg2/map.02-2322ffbc.lst"
     },
     {
      "id": "map.03",
-     "nonce": "562a8652934fc63859238caa78f6240a",
-     "size": 15827290,
+     "nonce": "6122e34eb1ff2bc8b64ed02cb3ed63c0",
+     "size": 15813218,
      "n": 892,
      "chunks": [
       {
-       "f": "kmg2/map.03-562a8652.c000",
-       "size": 15847473,
-       "md5": "bae8e72623e92db282c93827351bf53d",
+       "f": "kmg2/map.03-6122e34e.c000",
+       "size": 15833401,
+       "md5": "c9ebb291f137c9d170d09bd587c74802",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.03-562a8652.lst"
+     "lst": "kmg2/map.03-6122e34e.lst"
     },
     {
      "id": "map.04",
-     "nonce": "d51a1ea2ea262f47cee30421194e3673",
-     "size": 14668195,
+     "nonce": "7b26e80b56717778cf01ee5921b362d7",
+     "size": 14654908,
      "n": 905,
      "chunks": [
       {
-       "f": "kmg2/map.04-d51a1ea2.c000",
-       "size": 14688722,
-       "md5": "4cdfaaf5c2fd7dccff82086ea387d0f7",
+       "f": "kmg2/map.04-7b26e80b.c000",
+       "size": 14675435,
+       "md5": "5877c4e4117997a659f04c0ec25a4bcd",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.04-d51a1ea2.lst"
+     "lst": "kmg2/map.04-7b26e80b.lst"
     },
     {
      "id": "map.05",
-     "nonce": "ce4f55dd45ec9991f1539c143c463799",
-     "size": 24127118,
+     "nonce": "078717e814a0143430fac4da7bf55dae",
+     "size": 24110304,
      "n": 916,
      "chunks": [
       {
-       "f": "kmg2/map.05-ce4f55dd.c000",
-       "size": 24147849,
-       "md5": "329fdfa3d84848e60ba000fca968da35",
+       "f": "kmg2/map.05-078717e8.c000",
+       "size": 24131035,
+       "md5": "571ea3ca512d7dddc4929e8f1619b7d8",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.05-ce4f55dd.lst"
+     "lst": "kmg2/map.05-078717e8.lst"
     },
     {
      "id": "map.06",
-     "nonce": "7902ad27cf9212584db81bf3b3f45e84",
-     "size": 18834681,
+     "nonce": "08c4e4c552608ec9d6e97ced40506446",
+     "size": 18825239,
      "n": 894,
      "chunks": [
       {
-       "f": "kmg2/map.06-7902ad27.c000",
-       "size": 18854938,
-       "md5": "0376120c3286bb3c126190c166d9ef64",
+       "f": "kmg2/map.06-08c4e4c5.c000",
+       "size": 18845496,
+       "md5": "67a10c1cd32a80c56e430cd6d65c03bc",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.06-7902ad27.lst"
+     "lst": "kmg2/map.06-08c4e4c5.lst"
     }
    ]
   },
