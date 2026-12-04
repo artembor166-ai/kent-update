@@ -1,0 +1,504 @@
+{
+ "format": 2,
+ "version": 1796364000,
+ "paks": [
+  {
+   "name": "map",
+   "title": "Карта",
+   "buckets": 7,
+   "size": 119433148,
+   "parts": [
+    {
+     "id": "map.00",
+     "nonce": "4c20e93d5061e517344fc294df515a40",
+     "size": 14665818,
+     "n": 868,
+     "chunks": [
+      {
+       "f": "kmg2/map.00-4c20e93d.c000",
+       "size": 14685474,
+       "md5": "73506b29e94087bf41318d3cb9f535f1",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/map.00-4c20e93d.lst"
+    },
+    {
+     "id": "map.01",
+     "nonce": "45b9592d8dc7bdad192f7e7729316e73",
+     "size": 17624168,
+     "n": 874,
+     "chunks": [
+      {
+       "f": "kmg2/map.01-45b9592d.c000",
+       "size": 17643938,
+       "md5": "ca2ca26cdaf03f25ca1cf3faaaba8873",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/map.01-45b9592d.lst"
+    },
+    {
+     "id": "map.02",
+     "nonce": "f30c7756007c74472ddb689beacd9aff",
+     "size": 14979894,
+     "n": 899,
+     "chunks": [
+      {
+       "f": "kmg2/map.02-f30c7756.c000",
+       "size": 15000254,
+       "md5": "fb9115ad4036c8083649e7eb5e78612f",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/map.02-f30c7756.lst"
+    },
+    {
+     "id": "map.03",
+     "nonce": "b179ef2f6b88164e30841d7e1e8b8a5b",
+     "size": 15843657,
+     "n": 892,
+     "chunks": [
+      {
+       "f": "kmg2/map.03-b179ef2f.c000",
+       "size": 15863840,
+       "md5": "8352a55564d0da628a7d6c9022ab31d1",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/map.03-b179ef2f.lst"
+    },
+    {
+     "id": "map.04",
+     "nonce": "796e7081941df4e3a45f32a27f9d5152",
+     "size": 14667328,
+     "n": 905,
+     "chunks": [
+      {
+       "f": "kmg2/map.04-796e7081.c000",
+       "size": 14687855,
+       "md5": "ed575a02f80d844914050eba009472bb",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/map.04-796e7081.lst"
+    },
+    {
+     "id": "map.05",
+     "nonce": "badaf954c8f8487afbf71da12ab28985",
+     "size": 22817274,
+     "n": 916,
+     "chunks": [
+      {
+       "f": "kmg2/map.05-badaf954.c000",
+       "size": 22838005,
+       "md5": "590816f61b1cbb78ef49803d80dd9278",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/map.05-badaf954.lst"
+    },
+    {
+     "id": "map.06",
+     "nonce": "55ec5a9334a52e09daaa24c59e4caed1",
+     "size": 18835009,
+     "n": 894,
+     "chunks": [
+      {
+       "f": "kmg2/map.06-55ec5a93.c000",
+       "size": 18855266,
+       "md5": "1afd91d53298b572a175127abb08a68a",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/map.06-55ec5a93.lst"
+    }
+   ]
+  },
+  {
+   "name": "skins",
+   "title": "Скины",
+   "buckets": 13,
+   "size": 210031680,
+   "parts": [
+    {
+     "id": "skins.00",
+     "nonce": "488e83f15f858db89836e9c5a8d6c4e1",
+     "size": 17407595,
+     "n": 231,
+     "chunks": [
+      {
+       "f": "kmg2/skins.00-488e83f1.c000",
+       "size": 17416349,
+       "md5": "2878565b6cb84bfca72ecf01116f5e58",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.00-488e83f1.lst"
+    },
+    {
+     "id": "skins.01",
+     "nonce": "8c0eeec703b68f129623086af397646a",
+     "size": 21807891,
+     "n": 213,
+     "chunks": [
+      {
+       "f": "kmg2/skins.01-8c0eeec7.c000",
+       "size": 21815944,
+       "md5": "a9a20aa7265822bb6de6ca6cafbb17d7",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.01-8c0eeec7.lst"
+    },
+    {
+     "id": "skins.02",
+     "nonce": "df63293b7c82f5dab338bbc96fe6f411",
+     "size": 9370631,
+     "n": 155,
+     "chunks": [
+      {
+       "f": "kmg2/skins.02-df63293b.c000",
+       "size": 9376458,
+       "md5": "c6218a61c654e108113c079da5050180",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.02-df63293b.lst"
+    },
+    {
+     "id": "skins.03",
+     "nonce": "121b226628bde551fd4045a76377f51a",
+     "size": 28100667,
+     "n": 204,
+     "chunks": [
+      {
+       "f": "kmg2/skins.03-121b2266.c000",
+       "size": 28108312,
+       "md5": "40575ad617ac2ef235c09e09577b6949",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.03-121b2266.lst"
+    },
+    {
+     "id": "skins.04",
+     "nonce": "e01b58308e9b1f09d26708361d9c09c8",
+     "size": 14171254,
+     "n": 255,
+     "chunks": [
+      {
+       "f": "kmg2/skins.04-e01b5830.c000",
+       "size": 14180637,
+       "md5": "83799fe9762795a260ed7b1ad559ad23",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.04-e01b5830.lst"
+    },
+    {
+     "id": "skins.05",
+     "nonce": "9f56abff99a8b8395659871c4a57aa9f",
+     "size": 14553696,
+     "n": 240,
+     "chunks": [
+      {
+       "f": "kmg2/skins.05-9f56abff.c000",
+       "size": 14562737,
+       "md5": "240a6298b1c9d081f37caccda4f89278",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.05-9f56abff.lst"
+    },
+    {
+     "id": "skins.06",
+     "nonce": "06b9ce19191fbcfd74bace67ba949972",
+     "size": 9703194,
+     "n": 158,
+     "chunks": [
+      {
+       "f": "kmg2/skins.06-06b9ce19.c000",
+       "size": 9709181,
+       "md5": "8020e6cf2e0fe9d1444c2be71a22664a",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.06-06b9ce19.lst"
+    },
+    {
+     "id": "skins.07",
+     "nonce": "5ba6eda7d86554c8215c99ff15f5fb5f",
+     "size": 13459060,
+     "n": 242,
+     "chunks": [
+      {
+       "f": "kmg2/skins.07-5ba6eda7.c000",
+       "size": 13468206,
+       "md5": "c97a30863f409cba50bc6e4e9299b19b",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.07-5ba6eda7.lst"
+    },
+    {
+     "id": "skins.08",
+     "nonce": "2f5105b7aa56be464204e734592d165c",
+     "size": 11363359,
+     "n": 167,
+     "chunks": [
+      {
+       "f": "kmg2/skins.08-2f5105b7.c000",
+       "size": 11369614,
+       "md5": "ffa3549ad681f38efbb2e51ffbbb80c3",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.08-2f5105b7.lst"
+    },
+    {
+     "id": "skins.09",
+     "nonce": "eb3b7f3e95934fff80eccfee843806b7",
+     "size": 13599167,
+     "n": 188,
+     "chunks": [
+      {
+       "f": "kmg2/skins.09-eb3b7f3e.c000",
+       "size": 13606484,
+       "md5": "f004b07437dff5c207e099a8e04c4eef",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.09-eb3b7f3e.lst"
+    },
+    {
+     "id": "skins.10",
+     "nonce": "7c22bfe73093a7788830a14d65decb49",
+     "size": 15585074,
+     "n": 252,
+     "chunks": [
+      {
+       "f": "kmg2/skins.10-7c22bfe7.c000",
+       "size": 15594699,
+       "md5": "ab7123dc6fd18dd27d84ba6c4d2539ba",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.10-7c22bfe7.lst"
+    },
+    {
+     "id": "skins.11",
+     "nonce": "44901ff4e40696adc5c893aa143a8279",
+     "size": 24833798,
+     "n": 210,
+     "chunks": [
+      {
+       "f": "kmg2/skins.11-44901ff4.c000",
+       "size": 24841917,
+       "md5": "a63387087799d2d219d35523337e890f",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.11-44901ff4.lst"
+    },
+    {
+     "id": "skins.12",
+     "nonce": "cd87798cc148e0ef59ed4753cecc794b",
+     "size": 16076294,
+     "n": 224,
+     "chunks": [
+      {
+       "f": "kmg2/skins.12-cd87798c.c000",
+       "size": 16084769,
+       "md5": "acdc342ca4f2467ad60a9a6a47d36345",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/skins.12-cd87798c.lst"
+    }
+   ]
+  },
+  {
+   "name": "acc",
+   "title": "Аксессуары и текстуры",
+   "buckets": 2,
+   "size": 31225737,
+   "parts": [
+    {
+     "id": "acc.00",
+     "nonce": "cde2d0bde712aa43e7a1279622def385",
+     "size": 19933643,
+     "n": 680,
+     "chunks": [
+      {
+       "f": "kmg2/acc.00-cde2d0bd.c000",
+       "size": 19964596,
+       "md5": "b7445a4f580b84ab49cc0d4ed0845f34",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/acc.00-cde2d0bd.lst"
+    },
+    {
+     "id": "acc.01",
+     "nonce": "cfc754e04260eb2e53d4c41d9a6cc998",
+     "size": 11292094,
+     "n": 258,
+     "chunks": [
+      {
+       "f": "kmg2/acc.01-cfc754e0.c000",
+       "size": 11301019,
+       "md5": "b5447f34f0c7ce8e8e8e834dedaec83c",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/acc.01-cfc754e0.lst"
+    }
+   ]
+  },
+  {
+   "name": "cars",
+   "title": "Машины",
+   "buckets": 6,
+   "size": 98366737,
+   "parts": [
+    {
+     "id": "cars.00",
+     "nonce": "05fc7d1c13ddb7dc8bbd36c652bd57db",
+     "size": 9201076,
+     "n": 330,
+     "chunks": [
+      {
+       "f": "kmg2/cars.00-05fc7d1c.c000",
+       "size": 9215985,
+       "md5": "954f0e5b1acc2afe96ae59f110fe5599",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/cars.00-05fc7d1c.lst"
+    },
+    {
+     "id": "cars.01",
+     "nonce": "6ce6ecce86294cd7a2754d0f0c0d6723",
+     "size": 17752286,
+     "n": 280,
+     "chunks": [
+      {
+       "f": "kmg2/cars.01-6ce6ecce.c000",
+       "size": 17764135,
+       "md5": "ed9ec7fbf9fe00cac02fa196e1eecc54",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/cars.01-6ce6ecce.lst"
+    },
+    {
+     "id": "cars.02",
+     "nonce": "7d734dd3e8dde6b9b2271c499cd55409",
+     "size": 25996018,
+     "n": 367,
+     "chunks": [
+      {
+       "f": "kmg2/cars.02-7d734dd3.c000",
+       "size": 26012051,
+       "md5": "f9e6ccbc3e0faeef2441f5ab0b4c9a0d",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/cars.02-7d734dd3.lst"
+    },
+    {
+     "id": "cars.03",
+     "nonce": "141df7c4fe616ae2a60fd8125e4f0963",
+     "size": 16771863,
+     "n": 333,
+     "chunks": [
+      {
+       "f": "kmg2/cars.03-141df7c4.c000",
+       "size": 16786574,
+       "md5": "868f11b30a4a3eaa4f195164e46228ed",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/cars.03-141df7c4.lst"
+    },
+    {
+     "id": "cars.04",
+     "nonce": "18c54ae3820014615010221f18b761f4",
+     "size": 11470344,
+     "n": 333,
+     "chunks": [
+      {
+       "f": "kmg2/cars.04-18c54ae3.c000",
+       "size": 11485111,
+       "md5": "0be133dc4be0c609f42ae33c835a18db",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/cars.04-18c54ae3.lst"
+    },
+    {
+     "id": "cars.05",
+     "nonce": "e424b422a0acb0f9e0a6c7bb0c5987e1",
+     "size": 17175150,
+     "n": 306,
+     "chunks": [
+      {
+       "f": "kmg2/cars.05-e424b422.c000",
+       "size": 17188283,
+       "md5": "0ef071844cb648c2743e9b51f4680956",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/cars.05-e424b422.lst"
+    }
+   ]
+  },
+  {
+   "name": "anim",
+   "title": "Анимации",
+   "buckets": 1,
+   "size": 11566523,
+   "parts": [
+    {
+     "id": "anim.00",
+     "nonce": "f99cc7cebeb495b5358e06e6a9df4512",
+     "size": 11566523,
+     "n": 1,
+     "chunks": [
+      {
+       "f": "kmg2/anim.00-f99cc7ce.c000",
+       "size": 11566549,
+       "md5": "f4da072da9e1d447a80bb73ffc0aa2d0",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/anim.00-f99cc7ce.lst"
+    }
+   ]
+  },
+  {
+   "name": "thumbs",
+   "title": "Картинки меню",
+   "buckets": 1,
+   "size": 1081570,
+   "parts": [
+    {
+     "id": "thumbs.00",
+     "nonce": "b914072e0f1c6be8e162614feeb0e9aa",
+     "size": 1081570,
+     "n": 531,
+     "chunks": [
+      {
+       "f": "kmg2/thumbs.00-b914072e.c000",
+       "size": 1102460,
+       "md5": "0e06ecaaff44e29f7175ef0b81772f84",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/thumbs.00-b914072e.lst"
+    }
+   ]
+  }
+ ]
+}
