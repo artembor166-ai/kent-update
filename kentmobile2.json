@@ -1,117 +1,117 @@
 {
  "format": 2,
- "version": 1796412551,
+ "version": 1796479400,
  "paks": [
   {
    "name": "map",
    "title": "Карта",
    "buckets": 7,
-   "size": 167655348,
+   "size": 194632392,
    "parts": [
     {
      "id": "map.00",
-     "nonce": "40c0b47f34cb77ba586a541532ddddab",
-     "size": 20983175,
+     "nonce": "e4f8863c27ed02488e8f6990ab4b58a2",
+     "size": 24515187,
      "n": 1318,
      "chunks": [
       {
-       "f": "kmg2/map.00-40c0b47f.c000",
-       "size": 21013166,
-       "md5": "c92f22e6914c5ccbbbda66f036377046",
+       "f": "kmg2/map.00-e4f8863c.c000",
+       "size": 24545178,
+       "md5": "4a8da0efc103226e46bfc6e017acfa6e",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.00-40c0b47f.lst"
+     "lst": "kmg2/map.00-e4f8863c.lst"
     },
     {
      "id": "map.01",
-     "nonce": "5bc95c4df6f80279fbaea40506be5c2d",
-     "size": 25780474,
+     "nonce": "06366ed1a3dd420ab65a56b47c7fe9ec",
+     "size": 30426276,
      "n": 1332,
      "chunks": [
       {
-       "f": "kmg2/map.01-5bc95c4d.c000",
-       "size": 25810765,
-       "md5": "aaab42bae57e8a2656fb4d89b748bf38",
+       "f": "kmg2/map.01-06366ed1.c000",
+       "size": 30456567,
+       "md5": "363a95ef61677c7df6313f03d6d2ff94",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.01-5bc95c4d.lst"
+     "lst": "kmg2/map.01-06366ed1.lst"
     },
     {
      "id": "map.02",
-     "nonce": "25aa9d7dc41be14d9e9117c41016d7bf",
-     "size": 19803254,
+     "nonce": "352de3de666c626ee9f0add1d3ade1b9",
+     "size": 23864862,
      "n": 1369,
      "chunks": [
       {
-       "f": "kmg2/map.02-25aa9d7d.c000",
-       "size": 19834398,
-       "md5": "a32fb6f636fc75ddea6eed28e55058c4",
+       "f": "kmg2/map.02-352de3de.c000",
+       "size": 23896006,
+       "md5": "affa16b81e12d7950891bf8b84070bb6",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.02-25aa9d7d.lst"
+     "lst": "kmg2/map.02-352de3de.lst"
     },
     {
      "id": "map.03",
-     "nonce": "c9a2554f6a25dab0bc160472fc080edc",
-     "size": 24233089,
+     "nonce": "0190fd294484ef01c830d18b30737a09",
+     "size": 27806864,
      "n": 1347,
      "chunks": [
       {
-       "f": "kmg2/map.03-c9a2554f.c000",
-       "size": 24263727,
-       "md5": "acf6d9f3209e02a1a3225c33ec552f68",
+       "f": "kmg2/map.03-0190fd29.c000",
+       "size": 27837502,
+       "md5": "9cd133c12dc2438fc4cf6cd47edca230",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.03-c9a2554f.lst"
+     "lst": "kmg2/map.03-0190fd29.lst"
     },
     {
      "id": "map.04",
-     "nonce": "6978aeb7f5a077b97f510fea92fd1d29",
-     "size": 20770908,
+     "nonce": "c4119c0c7c49b5b66dfbe74d90cf049b",
+     "size": 24498271,
      "n": 1372,
      "chunks": [
       {
-       "f": "kmg2/map.04-6978aeb7.c000",
-       "size": 20802165,
-       "md5": "cd5aefe2939456b6c857f5a3e0d216de",
+       "f": "kmg2/map.04-c4119c0c.c000",
+       "size": 24529528,
+       "md5": "48817357b3ce91cb77690a8c2e2b177a",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.04-6978aeb7.lst"
+     "lst": "kmg2/map.04-c4119c0c.lst"
     },
     {
      "id": "map.05",
-     "nonce": "e41887f22a622739597b3c3da6af8dce",
-     "size": 31262542,
+     "nonce": "59b068bdc0c8b7654e977b0b8e79e961",
+     "size": 34356878,
      "n": 1399,
      "chunks": [
       {
-       "f": "kmg2/map.05-e41887f2.c000",
-       "size": 31294374,
-       "md5": "916487acd0dcbf2a6c2d2fd6338781be",
+       "f": "kmg2/map.05-59b068bd.c000",
+       "size": 34388710,
+       "md5": "0bcbaea70a5d6576c9d23876af30f5c6",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.05-e41887f2.lst"
+     "lst": "kmg2/map.05-59b068bd.lst"
     },
     {
      "id": "map.06",
-     "nonce": "5a7f8a91e66b76c4ba80fcc38b9753d9",
-     "size": 24821906,
+     "nonce": "7b0ea7c95116b2ceb18b9c78de2d5c87",
+     "size": 29164054,
      "n": 1344,
      "chunks": [
       {
-       "f": "kmg2/map.06-5a7f8a91.c000",
-       "size": 24852507,
-       "md5": "f0618858b02b5034ad3d8bf08b1025c6",
+       "f": "kmg2/map.06-7b0ea7c9.c000",
+       "size": 29194655,
+       "md5": "657d12fbc3c07f83048b1a37d5aa6a7c",
        "at": 0
       }
      ],
-     "lst": "kmg2/map.06-5a7f8a91.lst"
+     "lst": "kmg2/map.06-7b0ea7c9.lst"
     }
    ]
   },
@@ -481,22 +481,22 @@
    "name": "thumbs",
    "title": "Картинки меню",
    "buckets": 1,
-   "size": 1081570,
+   "size": 1922013,
    "parts": [
     {
      "id": "thumbs.00",
-     "nonce": "b914072e0f1c6be8e162614feeb0e9aa",
-     "size": 1081570,
-     "n": 531,
+     "nonce": "185f4cba6e919b447bad3366f9b42e59",
+     "size": 1922013,
+     "n": 627,
      "chunks": [
       {
-       "f": "kmg2/thumbs.00-b914072e.c000",
-       "size": 1102460,
-       "md5": "0e06ecaaff44e29f7175ef0b81772f84",
+       "f": "kmg2/thumbs.00-185f4cba.c000",
+       "size": 1946034,
+       "md5": "eb3fdb57edea3604c87c67ca9e26158d",
        "at": 0
       }
      ],
-     "lst": "kmg2/thumbs.00-b914072e.lst"
+     "lst": "kmg2/thumbs.00-185f4cba.lst"
     }
    ]
   }
