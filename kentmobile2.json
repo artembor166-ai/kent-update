@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": 1796489975,
+ "version": 1796496108,
  "paks": [
   {
    "name": "map",
@@ -320,39 +320,39 @@
   },
   {
    "name": "acc",
-   "title": "Аксессуары и текстуры",
+   "title": "Аксессуары, оружие и текстуры",
    "buckets": 2,
-   "size": 31225737,
+   "size": 36504360,
    "parts": [
     {
      "id": "acc.00",
-     "nonce": "cde2d0bde712aa43e7a1279622def385",
-     "size": 19933643,
-     "n": 680,
+     "nonce": "af06f35edbff0ebfa15805ff6fcfcf95",
+     "size": 22209856,
+     "n": 692,
      "chunks": [
       {
-       "f": "kmg2/acc.00-cde2d0bd.c000",
-       "size": 19964596,
-       "md5": "b7445a4f580b84ab49cc0d4ed0845f34",
+       "f": "kmg2/acc.00-af06f35e.c000",
+       "size": 22241159,
+       "md5": "dd852241ab709168ae5bd37c758166f3",
        "at": 0
       }
      ],
-     "lst": "kmg2/acc.00-cde2d0bd.lst"
+     "lst": "kmg2/acc.00-af06f35e.lst"
     },
     {
      "id": "acc.01",
-     "nonce": "cfc754e04260eb2e53d4c41d9a6cc998",
-     "size": 11292094,
-     "n": 258,
+     "nonce": "c9dd3e40431a4f1adee62984e7137eef",
+     "size": 14294504,
+     "n": 314,
      "chunks": [
       {
-       "f": "kmg2/acc.01-cfc754e0.c000",
-       "size": 11301019,
-       "md5": "b5447f34f0c7ce8e8e8e834dedaec83c",
+       "f": "kmg2/acc.01-c9dd3e40.c000",
+       "size": 14305576,
+       "md5": "78237d17b03e09df962d6e109c5e1808",
        "at": 0
       }
      ],
-     "lst": "kmg2/acc.01-cfc754e0.lst"
+     "lst": "kmg2/acc.01-c9dd3e40.lst"
     }
    ]
   },
@@ -458,22 +458,22 @@
    "name": "anim",
    "title": "Анимации",
    "buckets": 1,
-   "size": 11721787,
+   "size": 12419429,
    "parts": [
     {
      "id": "anim.00",
-     "nonce": "d3eb8bc51b9476ae1964ae7dddb29b5c",
-     "size": 11721787,
+     "nonce": "ec62c1ed5e05888d75ebb77e84da29df",
+     "size": 12419429,
      "n": 1,
      "chunks": [
       {
-       "f": "kmg2/anim.00-d3eb8bc5.c000",
-       "size": 11721813,
-       "md5": "29afa6c434e546cc0629bc051724275a",
+       "f": "kmg2/anim.00-ec62c1ed.c000",
+       "size": 12419455,
+       "md5": "3dc4ab909c766bb002a4e2e18ea72a4b",
        "at": 0
       }
      ],
-     "lst": "kmg2/anim.00-d3eb8bc5.lst"
+     "lst": "kmg2/anim.00-ec62c1ed.lst"
     }
    ]
   },
@@ -481,22 +481,22 @@
    "name": "thumbs",
    "title": "Картинки меню",
    "buckets": 1,
-   "size": 1981678,
+   "size": 2203692,
    "parts": [
     {
      "id": "thumbs.00",
-     "nonce": "45611043fa54198965d3dc9aae4d4e61",
-     "size": 1981678,
-     "n": 633,
+     "nonce": "baafbcc3ca497b008622e9f75ad5d67a",
+     "size": 2203692,
+     "n": 654,
      "chunks": [
       {
-       "f": "kmg2/thumbs.00-45611043.c000",
-       "size": 2005895,
-       "md5": "6271bb687c6af0b6b62a631225884ab6",
+       "f": "kmg2/thumbs.00-baafbcc3.c000",
+       "size": 2228665,
+       "md5": "a4fc2772f2ffad44aff2aa49f3a65a5e",
        "at": 0
       }
      ],
-     "lst": "kmg2/thumbs.00-45611043.lst"
+     "lst": "kmg2/thumbs.00-baafbcc3.lst"
     }
    ]
   }
