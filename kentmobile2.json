@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": 1796986597,
+ "version": 1797000874,
  "paks": [
   {
    "name": "map",
@@ -360,22 +360,22 @@
    "name": "cars",
    "title": "Машины",
    "buckets": 6,
-   "size": 144167587,
+   "size": 147928305,
    "parts": [
     {
      "id": "cars.00",
-     "nonce": "a6a196c0c632bb152a444f69c7db9877",
-     "size": 23347412,
-     "n": 416,
+     "nonce": "b934b7447fe1f73cbfc412b611b4430e",
+     "size": 23928588,
+     "n": 420,
      "chunks": [
       {
-       "f": "kmg2/cars.00-a6a196c0.c000",
-       "size": 23365830,
-       "md5": "b3c8de6e289cc45e97a9c99b9cb8ed25",
+       "f": "kmg2/cars.00-b934b744.c000",
+       "size": 23947155,
+       "md5": "53388657f216a8d752eeb49e5b357003",
        "at": 0
       }
      ],
-     "lst": "kmg2/cars.00-a6a196c0.lst"
+     "lst": "kmg2/cars.00-b934b744.lst"
     },
     {
      "id": "cars.01",
@@ -424,33 +424,33 @@
     },
     {
      "id": "cars.04",
-     "nonce": "c3317d4c22a45c7ba73d69b8938e0bc3",
-     "size": 16100430,
-     "n": 529,
+     "nonce": "9ac506ff32aaa1712f46a2631ae113a6",
+     "size": 19280052,
+     "n": 530,
      "chunks": [
       {
-       "f": "kmg2/cars.04-c3317d4c.c000",
-       "size": 16123562,
-       "md5": "20b92db782d6ddebb73ec7b4711bb6f3",
+       "f": "kmg2/cars.04-9ac506ff.c000",
+       "size": 19303210,
+       "md5": "74868137474cff7c67c7e201f3836a60",
        "at": 0
       }
      ],
-     "lst": "kmg2/cars.04-c3317d4c.lst"
+     "lst": "kmg2/cars.04-9ac506ff.lst"
     },
     {
      "id": "cars.05",
-     "nonce": "22819340d9a6b80deabc96554c8ab311",
-     "size": 28111335,
+     "nonce": "8065ff84b0b73cdbba068152b8048eec",
+     "size": 28111255,
      "n": 479,
      "chunks": [
       {
-       "f": "kmg2/cars.05-22819340.c000",
-       "size": 28132151,
-       "md5": "d1db13f153b0b570dc6fb82f42cd24ad",
+       "f": "kmg2/cars.05-8065ff84.c000",
+       "size": 28132071,
+       "md5": "78e8c74393c626ede7eb763190817670",
        "at": 0
       }
      ],
-     "lst": "kmg2/cars.05-22819340.lst"
+     "lst": "kmg2/cars.05-8065ff84.lst"
     }
    ]
   },
@@ -481,22 +481,45 @@
    "name": "thumbs",
    "title": "Картинки меню",
    "buckets": 1,
-   "size": 2315888,
+   "size": 2321707,
    "parts": [
     {
      "id": "thumbs.00",
-     "nonce": "c5f25db0e041ddec08eb8dec0bceac54",
-     "size": 2315888,
-     "n": 670,
+     "nonce": "0aa3cf1add41821b88a7818370717545",
+     "size": 2321707,
+     "n": 671,
      "chunks": [
       {
-       "f": "kmg2/thumbs.00-c5f25db0.c000",
-       "size": 2341411,
-       "md5": "b7452152ab7741749ce255c8d1779e0c",
+       "f": "kmg2/thumbs.00-0aa3cf1a.c000",
+       "size": 2347263,
+       "md5": "0082aec6d5ae00c69578e2ecfb402cfa",
        "at": 0
       }
      ],
-     "lst": "kmg2/thumbs.00-c5f25db0.lst"
+     "lst": "kmg2/thumbs.00-0aa3cf1a.lst"
+    }
+   ]
+  },
+  {
+   "name": "ints",
+   "title": "Интерьеры",
+   "buckets": 1,
+   "size": 8530308,
+   "parts": [
+    {
+     "id": "ints.00",
+     "nonce": "a22cdff84b00d333b361ebdd909d66b4",
+     "size": 8530308,
+     "n": 218,
+     "chunks": [
+      {
+       "f": "kmg2/ints.00-a22cdff8.c000",
+       "size": 8536832,
+       "md5": "2a9b3afee1b7a927406eb6ee22e0f3c0",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/ints.00-a22cdff8.lst"
     }
    ]
   }
