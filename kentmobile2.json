@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": 1797592490,
+ "version": 1797596196,
  "paks": [
   {
    "name": "map",
@@ -504,22 +504,22 @@
    "name": "ints",
    "title": "Интерьеры",
    "buckets": 1,
-   "size": 8530308,
+   "size": 9326930,
    "parts": [
     {
      "id": "ints.00",
-     "nonce": "a22cdff84b00d333b361ebdd909d66b4",
-     "size": 8530308,
-     "n": 218,
+     "nonce": "1b13a2cac761dc2fab315e2b92478b52",
+     "size": 9326930,
+     "n": 249,
      "chunks": [
       {
-       "f": "kmg2/ints.00-a22cdff8.c000",
-       "size": 8536832,
-       "md5": "2a9b3afee1b7a927406eb6ee22e0f3c0",
+       "f": "kmg2/ints.00-1b13a2ca.c000",
+       "size": 9334442,
+       "md5": "9361dec11f5030d1c42cf9c97afe60fc",
        "at": 0
       }
      ],
-     "lst": "kmg2/ints.00-a22cdff8.lst"
+     "lst": "kmg2/ints.00-1b13a2ca.lst"
     }
    ]
   }
