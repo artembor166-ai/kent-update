@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": 1798166638,
+ "version": 1798297360,
  "paks": [
   {
    "name": "map",
@@ -497,6 +497,89 @@
       }
      ],
      "lst": "kmg2/thumbs.00-a57bcd2d.lst"
+    }
+   ]
+  },
+  {
+   "name": "res",
+   "title": "Игры, залы и музыка",
+   "buckets": 5,
+   "size": 88569812,
+   "parts": [
+    {
+     "id": "res.00",
+     "nonce": "60cb6c165773defd9401767162f031d3",
+     "size": 22523790,
+     "n": 441,
+     "chunks": [
+      {
+       "f": "kmg2/res.00-60cb6c16.c000",
+       "size": 22537494,
+       "md5": "9d9141a6fee609290b0936385c25c7d3",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/res.00-60cb6c16.lst"
+    },
+    {
+     "id": "res.01",
+     "nonce": "91e0d880a423c50a4c746360c14ffec4",
+     "size": 18855532,
+     "n": 158,
+     "chunks": [
+      {
+       "f": "kmg2/res.01-91e0d880.c000",
+       "size": 18859975,
+       "md5": "35b6fdc73b4549eac663c5fbe04dbab0",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/res.01-91e0d880.lst"
+    },
+    {
+     "id": "res.02",
+     "nonce": "549fe9c82e6d94d294b154f73e9bbebd",
+     "size": 10833390,
+     "n": 179,
+     "chunks": [
+      {
+       "f": "kmg2/res.02-549fe9c8.c000",
+       "size": 10838373,
+       "md5": "67408dc17202a44d150bba1522dbbf40",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/res.02-549fe9c8.lst"
+    },
+    {
+     "id": "res.03",
+     "nonce": "1477e7b5d93a3ab2a462e37e740c93e8",
+     "size": 13604651,
+     "n": 162,
+     "chunks": [
+      {
+       "f": "kmg2/res.03-1477e7b5.c000",
+       "size": 13609255,
+       "md5": "0b1f093c73929a9975f2ba9398692671",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/res.03-1477e7b5.lst"
+    },
+    {
+     "id": "res.04",
+     "nonce": "78ed1cd0556bf22494bf11cb3c6ff176",
+     "size": 22752449,
+     "n": 165,
+     "chunks": [
+      {
+       "f": "kmg2/res.04-78ed1cd0.c000",
+       "size": 22757156,
+       "md5": "eb82174ff3e2c296297366e7e8aafd20",
+       "at": 0
+      }
+     ],
+     "lst": "kmg2/res.04-78ed1cd0.lst"
     }
    ]
   },
