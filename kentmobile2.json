@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": 1798306281,
+ "version": 1798324622,
  "paks": [
   {
    "name": "map",
@@ -504,82 +504,82 @@
    "name": "res",
    "title": "Игры, залы и музыка",
    "buckets": 5,
-   "size": 92430055,
+   "size": 105898865,
    "parts": [
     {
      "id": "res.00",
-     "nonce": "f05ce62e0dd2c01b591f77845e1391b0",
-     "size": 23673434,
-     "n": 470,
+     "nonce": "3f8b9905477fc29d3b1bbc67bf20e67d",
+     "size": 26896067,
+     "n": 570,
      "chunks": [
       {
-       "f": "kmg2/res.00-f05ce62e.c000",
-       "size": 23687998,
-       "md5": "90f3a767f6a38f85d361db8c07714b8d",
+       "f": "kmg2/res.00-3f8b9905.c000",
+       "size": 26913529,
+       "md5": "e228a72d800c8873efa1f6cf8b5476f7",
        "at": 0
       }
      ],
-     "lst": "kmg2/res.00-f05ce62e.lst"
+     "lst": "kmg2/res.00-3f8b9905.lst"
     },
     {
      "id": "res.01",
-     "nonce": "99b07adc3e21ef56c12af802723f2900",
-     "size": 19264215,
-     "n": 167,
+     "nonce": "809bd6a273c9c2e3d35ccb90717cf366",
+     "size": 24339803,
+     "n": 232,
      "chunks": [
       {
-       "f": "kmg2/res.01-99b07adc.c000",
-       "size": 19268871,
-       "md5": "7790490ebaa469fc290cb2ff3c384eb5",
+       "f": "kmg2/res.01-809bd6a2.c000",
+       "size": 24346178,
+       "md5": "b7e04c5f51afa47edda086f568f37b08",
        "at": 0
       }
      ],
-     "lst": "kmg2/res.01-99b07adc.lst"
+     "lst": "kmg2/res.01-809bd6a2.lst"
     },
     {
      "id": "res.02",
-     "nonce": "a94977265387e1e41d72785bfcf8b337",
-     "size": 11193760,
-     "n": 184,
+     "nonce": "a07506b305ced620c57905e8f7d3e939",
+     "size": 12702888,
+     "n": 229,
      "chunks": [
       {
-       "f": "kmg2/res.02-a9497726.c000",
-       "size": 11198867,
-       "md5": "48059eb6da07e9f83a3524b4cc95542d",
+       "f": "kmg2/res.02-a07506b3.c000",
+       "size": 12709202,
+       "md5": "82452dc63b765ec39ee2d84f2560a627",
        "at": 0
       }
      ],
-     "lst": "kmg2/res.02-a9497726.lst"
+     "lst": "kmg2/res.02-a07506b3.lst"
     },
     {
      "id": "res.03",
-     "nonce": "6562fce6bb6c4a4501228f72bb27bb95",
-     "size": 15155927,
-     "n": 168,
+     "nonce": "e6bfdd597d9d425eba43fc080561ca40",
+     "size": 17442369,
+     "n": 217,
      "chunks": [
       {
-       "f": "kmg2/res.03-6562fce6.c000",
-       "size": 15160675,
-       "md5": "85ca738a8190b5f582552764afbc2f4a",
+       "f": "kmg2/res.03-e6bfdd59.c000",
+       "size": 17448411,
+       "md5": "6e514c3cfc54f93cdf14aeb5ff687d5f",
        "at": 0
       }
      ],
-     "lst": "kmg2/res.03-6562fce6.lst"
+     "lst": "kmg2/res.03-e6bfdd59.lst"
     },
     {
      "id": "res.04",
-     "nonce": "5e41eda6eaa1d35ea19da3a6b4279fd0",
-     "size": 23142719,
-     "n": 170,
+     "nonce": "af71ee454ce4fe14d61801310b77c11f",
+     "size": 24517738,
+     "n": 216,
      "chunks": [
       {
-       "f": "kmg2/res.04-5e41eda6.c000",
-       "size": 23147547,
-       "md5": "9c927f6f61b06dc2de9a4620f25644b6",
+       "f": "kmg2/res.04-af71ee45.c000",
+       "size": 24523816,
+       "md5": "d4ddc33175ebc1df20db3fb133dec29f",
        "at": 0
       }
      ],
-     "lst": "kmg2/res.04-5e41eda6.lst"
+     "lst": "kmg2/res.04-af71ee45.lst"
     }
    ]
   },
